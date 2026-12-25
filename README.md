@@ -154,7 +154,7 @@ Ensure your HuggingFace token has access to the model and is properly set in you
 
 ## � Resources
 
-- **GitHub Repo**: [vLLM vs SGLang Benchmarks](https://github.com/lukaLLM/vLLM_vs_SGLang_benchmarks)
+- **GitHub Repo**: [vLLM vs SGLang Benchmarks](https://github.com/LukaszGawendaAI/vLLM_vs_SGLang_benchmarks)
 - **vLLM Documentation**: 
   - [vLLM GitHub](https://github.com/vllm-project/vllm)
   - [vLLM Docs](https://docs.vllm.ai)
